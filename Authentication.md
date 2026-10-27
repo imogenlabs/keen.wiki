@@ -4,27 +4,40 @@
 
 Generate at [id.atlassian.com/manage-profile/security/api-tokens](https://id.atlassian.com/manage-profile/security/api-tokens).
 
+### Config File
+
+`~/.config/keen/auth.json` (used by `keen` and `keen-mcp`):
+
+```json
+{ "base_url": "https://your-site.atlassian.net", "username": "you@example.com", "password": "your-api-token" }
+```
+
+Keep it private: `chmod 600 ~/.config/keen/auth.json`.
+
+Both also read `~/.config/keen/config.toml` when there is no `auth.json`. Note the key names:
+
+```toml
+base_url = 'https://your-site.atlassian.net'
+cloud_platform_username = 'you@example.com'
+cloud_platform_password = 'your-api-token'
+```
+
 ### Environment Variables
+
+Environment variables override either file and work for both `keen` and `keen-mcp`:
 
 ```bash
 export JIRA_CLOUD_PLATFORM_USERNAME="you@example.com"
 export JIRA_CLOUD_PLATFORM_PASSWORD="your-api-token"
+export JIRA_CLOUD_PLATFORM_URL="https://your-site.atlassian.net"
 ```
 
-### Config File
-
-`~/.config/jira-pp-cli-pp-cli/config.toml`:
-
-```toml
-base_url = 'https://your-domain.atlassian.net'
-username = 'you@example.com'
-password = 'your-api-token'
-```
+`JIRA_PP_CLI_BASE_URL` also sets the site and wins if both are set.
 
 ### Verify
 
 ```bash
-atlas-cli doctor
+keen doctor
 ```
 
 Expected output:

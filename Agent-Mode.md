@@ -7,23 +7,24 @@ The CLI is designed for AI agents first. The `--agent` flag sets `--json --compa
 Reference the CLI in CLAUDE.md:
 
 ```markdown
-**Jira PP CLI:** `~/repos/jira-pp-cli/jira-pp-cli` — 1,091-endpoint CLI for all Atlassian APIs.
+**Keen:** `keen` — 1,091-endpoint CLI for all Atlassian APIs.
 Use this instead of raw curl for ALL Atlassian API calls.
-Auth: `export JIRA_CLOUD_PLATFORM_USERNAME=... JIRA_CLOUD_PLATFORM_PASSWORD=...`
+Auth: `~/.config/keen/auth.json`, or `export JIRA_CLOUD_PLATFORM_USERNAME=... JIRA_CLOUD_PLATFORM_PASSWORD=...`
 ```
 
 ## MCP Server
 
-The `atlas-mcp` binary exposes all 1,091 tools as MCP tools. Add to your MCP config:
+The `keen-mcp` binary exposes every keen command (1,114 tools) over MCP. Add to your MCP config:
 
 ```json
 {
   "mcpServers": {
-    "atlas": {
-      "command": "/path/to/atlas-mcp",
+    "keen": {
+      "command": "/path/to/keen-mcp",
       "env": {
         "JIRA_CLOUD_PLATFORM_USERNAME": "you@example.com",
-        "JIRA_CLOUD_PLATFORM_PASSWORD": "your-token"
+        "JIRA_CLOUD_PLATFORM_PASSWORD": "your-token",
+        "JIRA_CLOUD_PLATFORM_URL": "https://your-site.atlassian.net"
       }
     }
   }
@@ -35,9 +36,9 @@ The `atlas-mcp` binary exposes all 1,091 tools as MCP tools. Add to your MCP con
 Agents should use `which` to find commands:
 
 ```bash
-atlas-cli which "create sprint"
-atlas-cli which "search page"
-atlas-cli which "addon version"
+keen which "create sprint"
+keen which "search page"
+keen which "addon version"
 ```
 
 ## Output Parsing
