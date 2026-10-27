@@ -1,4 +1,4 @@
-# Atlas CLI Wiki
+# Keen CLI Wiki
 
 **The complete Atlassian platform CLI.** 1,091 endpoints across 6 APIs.
 
