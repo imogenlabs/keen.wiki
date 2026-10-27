@@ -15,4 +15,4 @@
 - [[Agent Mode]] — Using the CLI with AI agents (Claude Code, Codex, etc.)
 - [[Local Sync & Search]] — SQLite caching, offline search, analytics
 - [[Regeneration]] — How to regenerate from updated OpenAPI specs
-- [[Deployed Machines]] — Where Atlas CLI is installed across the fleet
+- [[Deployed Machines]] — Where Keen CLI is installed across the fleet
