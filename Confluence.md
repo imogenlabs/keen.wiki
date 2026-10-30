@@ -36,7 +36,7 @@ keen wiki get-content-descendants PAGE_ID --agent
 keen wiki copy-page PAGE_ID --stdin <<< '{"copyAttachments":true,"copyPermissions":true,"destination":{"type":"parent_page","value":"67890"}}'
 ```
 
-Markdown is not converted. Blog posts are not covered by these commands.
+Markdown is not converted. For blog posts, use the `blogposts` commands below.
 
 ## Labels
 
@@ -57,3 +57,20 @@ Space keys are specific to your site. List yours with `keen wiki get-spaces --ag
 | DOCS | Documentation |
 | ENG | Engineering |
 | OPS | Operations |
+
+## Confluence v2 API
+
+Atlassian is moving Confluence to its v2 API. keen has every v2 operation as a command grouped by what it works on: `pages`, `blogposts`, `spaces`, `folders`, `databases`, `whiteboards`, `custom-content`, `attachments`, `footer-comments`, `inline-comments`, `labels`, `tasks` and more. Run `keen <group> --help` to see them. The `wiki` commands above keep working.
+
+```bash
+# List spaces, then the pages in one
+keen spaces get --agent --select results.id,results.key,results.name
+keen pages get --space-id 65986 --limit 10 --agent
+
+# One page with its body
+keen pages get-by-id 66038 --body-format storage --agent
+
+# Blog posts and folders
+keen blogposts get --space-id 65986 --agent
+keen folders get-by-id 123456 --agent
+```
