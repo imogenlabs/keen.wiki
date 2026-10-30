@@ -63,6 +63,4 @@ keen doctor
 keen --version
 ```
 
-## Batch Install (Printing Press Library CLIs)
 
-keen is one of the CLIs from the [Printing Press library](https://github.com/mvanhorn/printing-press-library). To put the whole set on a machine, install each one with the command in its folder of that repo. The CLIs are listed on [[Deployed Machines]].
