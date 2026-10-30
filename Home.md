@@ -1,6 +1,6 @@
 # Keen Wiki
 
-**The complete Atlassian platform CLI.** 1,543 endpoints across 14 APIs.
+**The complete Atlassian platform CLI.** 1,843 endpoints across 15 APIs, plus the org chart and Teamwork Graph.
 
 ## Pages
 
@@ -13,6 +13,8 @@
 - [Service Desk](https://github.com/imogenlabs/keen#api-coverage) — Customer requests, queues, SLAs (`keen servicedeskapi`)
 - [Admin](https://github.com/imogenlabs/keen#api-coverage) — Organizations, policies, user management, provisioning (SCIM), API tokens ([[Authentication]] for the admin key)
 - [Assets & Compass](https://github.com/imogenlabs/keen#api-coverage) — Assets objects, schemas and AQL; Compass events and metrics
+- [Bitbucket](https://github.com/imogenlabs/keen#api-coverage) — Repositories, pull requests, pipelines (`keen bitbucket-...`; [[Authentication]] for private data)
+- [[Teamwork Graph]] — Org chart, teams, and a person's work across Atlassian
 - [[Agent Mode]] — Using the CLI with AI agents (Claude Code, Codex, etc.)
 - [Local Sync & Search](https://github.com/imogenlabs/keen#local-sync--offline-search) — SQLite caching, offline search, analytics
 - [Regeneration](https://github.com/imogenlabs/keen#regeneration) — How to regenerate from updated OpenAPI specs
