@@ -17,7 +17,7 @@ To see what a machine runs, ask it: `keen version`.
 
 | CLI | Category | What it does |
 |-----|----------|-------------|
-| keen | Atlassian | 1,130 endpoints: Jira, Confluence, Agile, Marketplace, JSM, Admin |
+| keen | Atlassian | 1,543 endpoints from v1.5.0: Jira, Confluence, Agile, Marketplace, JSM, Admin, Assets, Compass |
 | icloud | Apple | Query local iCloud Photo Library SQLite (macOS only) |
 | docker-hub | Dev Tools | Search, inspect Docker Hub repos and images |
 | posthog | Analytics | Product analytics |
