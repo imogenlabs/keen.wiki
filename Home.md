@@ -16,6 +16,9 @@
 - [Bitbucket](https://github.com/imogenlabs/keen#api-coverage) — Repositories, pull requests, pipelines (`keen bitbucket-...`; [[Authentication]] for private data)
 - [[Teamwork Graph]] — Org chart, teams, and a person's work across Atlassian
 - [[Agent Mode]] — Using the CLI with AI agents (Claude Code, Codex, etc.)
+- [[Sync and Search]] — Local copy, offline search, and fewer calls to Atlassian
+- [[Release Tracking]] — Record git release tags as Jira versions
+- [[Comparison]] — keen next to mcp-atlassian, Rovo MCP and jira-cli
 - [Local Sync & Search](https://github.com/imogenlabs/keen#local-sync--offline-search) — SQLite caching, offline search, analytics
 - [Regeneration](https://github.com/imogenlabs/keen#regeneration) — How to regenerate from updated OpenAPI specs
 - [[Deployed Machines]] — Where keen is installed across the fleet
